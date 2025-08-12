@@ -4,10 +4,10 @@ draft = false
 title = 'About'
 +++
 
-I am a mathematician and computer scientist interested in topological data analysis. 
-I am currently a Ph.D graduate student at Washington State University studying mathematics. 
+I am a mathematician and computer scientist interested in computational geometry. 
+I am currently working at Pacific Northwest National Laboratory while I pursue my Ph.D in mathematics from Washington State University under the guidance of [Bala Krishnamoorthy](https://bala-krishnamoorthy.github.io/).
 I received a bachelors of science in mathematics from University of Washington Bothell in 2018.
 
-This website serves as a portfolio showcasing select projects as well as hosting my writing on math and technology.
+This website serves as a portfolio showcasing select projects and publications.
 
 A copy of my CV is available [here](/cv.pdf).

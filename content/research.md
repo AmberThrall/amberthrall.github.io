@@ -4,7 +4,7 @@ draft = false
 title = 'Research'
 +++
 
-## Computational Topology
+## Computational Geometry 
 
 [Steinhaus Filtration and Stable Paths in the Mapper](https://arxiv.org/abs/1906.08256), [Symposium on Computational Geometry](https://socg25.github.io/socg.html), 2025.
 

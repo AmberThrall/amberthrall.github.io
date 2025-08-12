@@ -58,8 +58,3 @@ url = "projects/"
 name = "Contact Me"
 weight = 4
 url  = "contact/"
-
-[[menu.main]]
-name = "Blog"
-weight = 5
-url  = "posts/"
