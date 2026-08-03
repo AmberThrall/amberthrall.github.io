@@ -27,6 +27,6 @@ In this work, Johnson's conjecture, and consequently Monov's conjecture, is esta
 
 # Presentations 
 
+- DAC'26 Work-in-Progress Poster Session, Long Beach, CA. July 26-29, 2026.
 - CG Week 2025, Kanazawa, JPN. June 23-27, 2025.
 - Undergraduate Poster Session at the Joint Mathematics Meetings, San Diego, CA. January 12, 2018.
-- University of Washington Undergraduate Research Symposium, Seattle, WA. May 18, 2017.

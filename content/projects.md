@@ -7,6 +7,13 @@ title = 'Projects'
 Below is a select collection of projects I've worked on.
 More projects can be viewed on my GitHub page: https://github.com/AmberThrall/
 
+### LockRoute
+
+LockRoute is a global routing tool for VLSI.
+It introduces a novel parallelization strategy centered around an R-Tree that captures nets that are likely to conflict with each other.
+
+https://github.com/AmberThrall/LockRoute
+
 ### Linear
 
 Linear is a C++14 linear algebra all-header library with built-in support for various matrix decomposition algorithms, including: QR, SVD, Schur, and more.
