@@ -14,7 +14,7 @@ While this may pose a challenge to derive stability results, we show that the St
 
 ## Electronic Design Automation
 
-[LockRoute: A Spatial Locking Framework for Parallel Global Routing](/papers/lockroute.pdf), [IEEE HPEC](https://ieee-hpec.org/2026-hpec-proceedings-0917/), 2026.
+[LockRoute: A Spatial Locking Framework for Parallel Global Routing](/papers/lockroute.pdf), [IEEE HPEC](https://ieeexplore.ieee.org/document/11802165), 2026.
 
 **Abstract:**
 Global routing is a crucial step in VLSI design that has become increasingly more complex as chip sizes and design scales grow. 
